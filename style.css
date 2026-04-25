@@ -6,13 +6,18 @@
     height: 100vh;
 }
 
-.buttons {
+.controls {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
     margin-top: 1vh;
-    
+}
+
+
+.controls button {
+    cursor: pointer;
+    padding: 8px 16px;
 }
 
 .slider {
@@ -21,14 +26,10 @@
     justify-content: center;
     gap: 10px;
     user-select: none;
+    flex-direction: column;
 }
 
-.dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background-color: gray;
-}
+
 
 
 .indicators {
